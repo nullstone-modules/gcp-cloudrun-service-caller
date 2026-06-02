@@ -1,0 +1,19 @@
+org_name: nullstone
+name: gcp-cloudrun-service-caller
+friendly_name: Cloud Run Service Caller
+description: Allow a GCP app to call an internal Cloud Run service
+category: capability
+subcategory: events
+provider_types:
+    - gcp
+platform: cloudrun
+subplatform: ""
+type: ""
+appCategories:
+    - container
+    - serverless
+    - server
+is_public: true
+tool_name: opentofu
+include: []
+source_url: https://github.com/nullstone-modules/gcp-cloudrun-service-caller

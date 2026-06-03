@@ -4,6 +4,10 @@ output "env" {
     {
       name  = "CLOUDRUN_SERVICE_URL"
       value = local.service_url
+    },
+    {
+      name = "CLOUDRUN_SERVICE_AUDIENCE"
+      value = local.service_audience
     }
   ]
 }
